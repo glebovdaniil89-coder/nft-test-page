@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тестовый NFT</title>
+<style>
+body {
+    background: #10131c;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 15px;
+}
+.card {
+    background: #202638;
+    padding: 25px;
+    border-radius: 18px;
+    width: 340px;
+    text-align: center;
+}
+.nft {
+    background: linear-gradient(135deg,#7955e8,#21b8c5);
+    height: 260px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-size: 80px;
+}
+button {
+    background: #8062ed;
+    color: white;
+    border: 0;
+    padding: 14px;
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+    <div class="nft">💎</div>
+    <h2>Test NFT #001</h2>
+    <p>Демонстрационное NFT-предложение</p>
+    <p>Цена: 0.00 ETH</p>
+    <button onclick="showOffer()">Посмотреть предложение</button>
+    <p id="result"></p>
+</div>
+
+<script>
+function showOffer() {
+    document.getElementById("result").textContent =
+        "Предложение открыто! Это безопасная тестовая демонстрация.";
+    console.log("Тестовый клик зарегистрирован");
+}
+</script>
+</body>
+</html>
